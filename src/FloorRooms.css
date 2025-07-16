@@ -1,0 +1,19 @@
+.floor-rooms {
+  text-align: center;
+  padding: 40px;
+}
+.room-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+.room-button {
+  padding: 10px;
+  width: 100px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: default;
+}
